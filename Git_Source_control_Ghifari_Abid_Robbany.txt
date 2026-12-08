@@ -3,6 +3,7 @@ Belajar Git Source Control
 Nama Lengkap Kamu : Ghifari Abid Robbany
 
 Saya senang belajar Git Source Control di Gamelab Indonesia (versi master)
+Saya sangat antusias belajar Git di Gamelab (versi branch-konflik)
 Latihan commit ke-1
 
 Latihan commit ke-2

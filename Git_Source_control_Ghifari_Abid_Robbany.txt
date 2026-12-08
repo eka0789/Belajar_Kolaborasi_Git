@@ -16,3 +16,5 @@ Latihan commit ke-5
 Latihan commit ke-6
 
 Latihan commit ke-7
+
+Materi branch dan merge selesai dipraktikkan

@@ -6,3 +6,5 @@ Saya senang belajar Git Source Control di Gamelab Indonesia
 Latihan commit ke-1
 
 Latihan commit ke-2
+
+Latihan commit ke-3

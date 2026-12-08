@@ -20,3 +20,5 @@ Latihan commit ke-7
 Materi branch dan merge selesai dipraktikkan
 
 Materi rebase dan cherry-pick selesai dipraktikkan
+
+Catatan khusus untuk cherry-pick

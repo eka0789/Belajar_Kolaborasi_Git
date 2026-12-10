@@ -1,1 +1,1 @@
-Teks konflik dari branch master
+Hasil resolve conflict branch master dan konflik-pr

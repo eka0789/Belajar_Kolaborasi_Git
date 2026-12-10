@@ -1,0 +1,2 @@
+Latihan: commit, push, pull, merge
+Update catatan latihan

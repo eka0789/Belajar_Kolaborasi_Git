@@ -1,2 +1,3 @@
 Latihan: commit, push, pull, merge
 Update catatan latihan
+Catatan latihan 1

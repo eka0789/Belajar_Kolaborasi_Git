@@ -1,1 +1,1 @@
-*.log 
+if (-not (Test-Path .gitignore)) { New-Item .gitignore -ItemType File }

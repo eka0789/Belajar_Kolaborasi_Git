@@ -3,7 +3,7 @@ print("Program Biodata Sederhana Dengan Python")
 print("========================================")
 
 nama = "Aquila"
-hobi = "bermain game"
+hobi = "Membaca Buku"
 alamat = "Mungkid"
 kota = "Magelang"
 

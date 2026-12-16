@@ -9,7 +9,7 @@ nama = "Hasan"
 
 hobi = "bermain game dan ngoding"
 alamat = "bowery hotel"
-kota = "New York City"
+kota = "Los Angeles"
 
 print("Nama Lengkap  :", nama)
 print("Alamat        :", alamat, "\n                Kota ", kota)

@@ -1,8 +1,7 @@
-<<<<<<< HEAD
+
 print("=======================================")
-=======
 ﻿print("=======================================")
-1216f14 (Update hobi di development)
+
 print("Program Biodata Sederhana Dengan Python")
 print("=======================================")
 

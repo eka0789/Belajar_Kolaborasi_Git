@@ -2,3 +2,5 @@ catatan 1
 catatan 2 
 catatan 3 
 isi dari branch-bukti-merge 
+baris sebelum rebase 
+baris target cherry-pick 

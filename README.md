@@ -1,3 +1,3 @@
 # Belajar_Kolaborasi_Git
 
-Muhammad Hafidz Pratama - Kota Magelang
+*Muhammad Hafidz Pratama - Kota Magelang*

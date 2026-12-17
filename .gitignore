@@ -1,1 +1,1 @@
-Git_Source_Control_MarcelinoAlfin.txt
+if (-not (Test-Path .gitignore)) { New-Item .gitignore -ItemType File }

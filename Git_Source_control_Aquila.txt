@@ -1,0 +1,7 @@
+@"
+Belajar Git Source Control
+
+Nama Lengkap Kamu : Aquila
+
+Saya senang belajar Git Source Control di Gamelab Indonesia
+"@ | Out-File -FilePath Git_Source_Control_Aquila.txt -Encoding utf8

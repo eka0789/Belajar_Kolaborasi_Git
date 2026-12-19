@@ -16,7 +16,7 @@ print("Alamat        :",alamat, "\n                Kota ", Kota, "Propinsi ",Pro
 print("Hobi          :", hobi, "Gaming" + "Learning" + "Researching")
 
 print ("Selamat Datang di :::::",nama )
-print ("=======================================")
-print ("=======================================")
+print ("=====================================")
+print ("=====================================")
  
 

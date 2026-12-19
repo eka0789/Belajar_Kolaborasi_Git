@@ -7,7 +7,7 @@ hobi = "Coding / Membaca"
 alamat = "Jl. Contoh No. 123"
 kota = "Bekasi"
 
-print("Nama Lengkap  :", nama)
+print("Nama you  :", nama)
 print("Alamat        :", alamat, "\n                Kota ", kota)
 print("Hobi          :", hobi)
-print("=======================================")
+print("======================================")

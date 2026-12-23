@@ -1,0 +1,3 @@
+Latihan Git Rebase
+
+Ini adalah perubahan pada branch master.

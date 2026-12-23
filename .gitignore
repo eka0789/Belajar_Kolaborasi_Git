@@ -1,1 +1,10 @@
-Git_Source_Control_MarcelinoAlfin.txt
+# File sementara
+*.tmp
+*.log
+
+# Folder cache
+cache/
+
+# File sistem
+Thumbs.db
+.DS_Store

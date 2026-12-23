@@ -1,0 +1,3 @@
+Latihan Git Rebase
+
+Ini adalah commit pertama pada branch fitur-rebase.

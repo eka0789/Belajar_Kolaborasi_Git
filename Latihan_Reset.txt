@@ -1,0 +1,1 @@
+Ini adalah file latihan perintah git reset.

@@ -1,3 +1,7 @@
 Latihan Git Rebase
 
-Ini adalah perubahan dari branch master.
+Ini adalah hasil penyelesaian Merge Conflict.
+
+Perubahan dari branch master dan konflik-a telah berhasil digabungkan.
+
+Saya berhasil mempraktikkan Resolve Conflict menggunakan Git.

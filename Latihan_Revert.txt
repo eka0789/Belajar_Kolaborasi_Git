@@ -1,3 +1,0 @@
-Ini adalah file latihan perintah git revert.
-
-Saya sedang belajar membatalkan perubahan menggunakan git revert.
